@@ -1,0 +1,1385 @@
+#VRML_SIM R2027a utf8
+
+WorldInfo {
+  title "LFR V2 - baseline"
+  basicTimeStep 4
+}
+Viewpoint {
+  fieldOfView 0.93
+  orientation 0 1 0 1.570796327
+  position 0 0 1.88
+  near 0.001
+}
+Background {
+  skyColor [
+    0.17 0.21 0.27
+  ]
+}
+DirectionalLight {
+  ambientIntensity 0.65
+  direction -0.5 0.6 -1
+  intensity 0.92
+}
+Solid {
+  translation 0 0 -0.01
+  children [
+    Shape {
+      appearance PBRAppearance {
+        roughness 1
+        metalness 0
+      }
+      geometry DEF FLOOR Box {
+        size 1.5 1.5 0.02
+      }
+    }
+  ]
+  name "test floor"
+  boundingObject USE FLOOR
+}
+Solid {
+  translation 0 -0.24 5e-05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_0 Box {
+        size 0.482 0.03 0.0001
+      }
+    }
+  ]
+  name "line 0"
+  boundingObject USE STRIP_0
+}
+Solid {
+  translation 0 0.24 5e-05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_1 Box {
+        size 0.482 0.03 0.0001
+      }
+    }
+  ]
+  name "line 1"
+  boundingObject USE STRIP_1
+}
+Solid {
+  translation 0.25176206 -0.23942217 5e-05
+  rotation 0 0 1 0.04908739
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_2 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 2"
+  boundingObject USE STRIP_2
+}
+Solid {
+  translation 0.2751729 -0.2371164 5e-05
+  rotation 0 0 1 0.14726216
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_3 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 3"
+  boundingObject USE STRIP_3
+}
+Solid {
+  translation 0.298245 -0.23252707 5e-05
+  rotation 0 0 1 0.24543693
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_4 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 4"
+  boundingObject USE STRIP_4
+}
+Solid {
+  translation 0.32075617 -0.22569838 5e-05
+  rotation 0 0 1 0.3436117
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_5 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 5"
+  boundingObject USE STRIP_5
+}
+Solid {
+  translation 0.34248962 -0.2166961 5e-05
+  rotation 0 0 1 0.44178647
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_6 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 6"
+  boundingObject USE STRIP_6
+}
+Solid {
+  translation 0.36323604 -0.20560691 5e-05
+  rotation 0 0 1 0.53996124
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_7 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 7"
+  boundingObject USE STRIP_7
+}
+Solid {
+  translation 0.38279562 -0.19253761 5e-05
+  rotation 0 0 1 0.63813601
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_8 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 8"
+  boundingObject USE STRIP_8
+}
+Solid {
+  translation 0.40098001 -0.17761407 5e-05
+  rotation 0 0 1 0.73631078
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_9 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 9"
+  boundingObject USE STRIP_9
+}
+Solid {
+  translation 0.41761407 -0.16098001 5e-05
+  rotation 0 0 1 0.83448555
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_10 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 10"
+  boundingObject USE STRIP_10
+}
+Solid {
+  translation 0.43253761 -0.14279562 5e-05
+  rotation 0 0 1 0.93266032
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_11 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 11"
+  boundingObject USE STRIP_11
+}
+Solid {
+  translation 0.44560691 -0.12323604 5e-05
+  rotation 0 0 1 1.03083509
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_12 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 12"
+  boundingObject USE STRIP_12
+}
+Solid {
+  translation 0.4566961 -0.10248962 5e-05
+  rotation 0 0 1 1.12900986
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_13 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 13"
+  boundingObject USE STRIP_13
+}
+Solid {
+  translation 0.46569838 -0.08075617 5e-05
+  rotation 0 0 1 1.22718463
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_14 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 14"
+  boundingObject USE STRIP_14
+}
+Solid {
+  translation 0.47252707 -0.058245 5e-05
+  rotation 0 0 1 1.3253594
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_15 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 15"
+  boundingObject USE STRIP_15
+}
+Solid {
+  translation 0.4771164 -0.0351729 5e-05
+  rotation 0 0 1 1.42353417
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_16 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 16"
+  boundingObject USE STRIP_16
+}
+Solid {
+  translation 0.47942217 -0.01176206 5e-05
+  rotation 0 0 1 1.52170894
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_17 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 17"
+  boundingObject USE STRIP_17
+}
+Solid {
+  translation 0.47942217 0.01176206 5e-05
+  rotation 0 0 1 1.61988371
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_18 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 18"
+  boundingObject USE STRIP_18
+}
+Solid {
+  translation 0.4771164 0.0351729 5e-05
+  rotation 0 0 1 1.71805848
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_19 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 19"
+  boundingObject USE STRIP_19
+}
+Solid {
+  translation 0.47252707 0.058245 5e-05
+  rotation 0 0 1 1.81623325
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_20 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 20"
+  boundingObject USE STRIP_20
+}
+Solid {
+  translation 0.46569838 0.08075617 5e-05
+  rotation 0 0 1 1.91440802
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_21 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 21"
+  boundingObject USE STRIP_21
+}
+Solid {
+  translation 0.4566961 0.10248962 5e-05
+  rotation 0 0 1 2.01258279
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_22 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 22"
+  boundingObject USE STRIP_22
+}
+Solid {
+  translation 0.44560691 0.12323604 5e-05
+  rotation 0 0 1 2.11075756
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_23 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 23"
+  boundingObject USE STRIP_23
+}
+Solid {
+  translation 0.43253761 0.14279562 5e-05
+  rotation 0 0 1 2.20893233
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_24 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 24"
+  boundingObject USE STRIP_24
+}
+Solid {
+  translation 0.41761407 0.16098001 5e-05
+  rotation 0 0 1 2.3071071
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_25 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 25"
+  boundingObject USE STRIP_25
+}
+Solid {
+  translation 0.40098001 0.17761407 5e-05
+  rotation 0 0 1 2.40528188
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_26 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 26"
+  boundingObject USE STRIP_26
+}
+Solid {
+  translation 0.38279562 0.19253761 5e-05
+  rotation 0 0 1 2.50345665
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_27 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 27"
+  boundingObject USE STRIP_27
+}
+Solid {
+  translation 0.36323604 0.20560691 5e-05
+  rotation 0 0 1 2.60163142
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_28 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 28"
+  boundingObject USE STRIP_28
+}
+Solid {
+  translation 0.34248962 0.2166961 5e-05
+  rotation 0 0 1 2.69980619
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_29 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 29"
+  boundingObject USE STRIP_29
+}
+Solid {
+  translation 0.32075617 0.22569838 5e-05
+  rotation 0 0 1 2.79798096
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_30 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 30"
+  boundingObject USE STRIP_30
+}
+Solid {
+  translation 0.298245 0.23252707 5e-05
+  rotation 0 0 1 2.89615573
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_31 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 31"
+  boundingObject USE STRIP_31
+}
+Solid {
+  translation 0.2751729 0.2371164 5e-05
+  rotation 0 0 1 2.9943305
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_32 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 32"
+  boundingObject USE STRIP_32
+}
+Solid {
+  translation 0.25176206 0.23942217 5e-05
+  rotation 0 0 1 3.09250527
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_33 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 33"
+  boundingObject USE STRIP_33
+}
+Solid {
+  translation -0.25176206 0.23942217 5e-05
+  rotation 0 0 1 3.19068004
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_34 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 34"
+  boundingObject USE STRIP_34
+}
+Solid {
+  translation -0.2751729 0.2371164 5e-05
+  rotation 0 0 1 3.28885481
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_35 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 35"
+  boundingObject USE STRIP_35
+}
+Solid {
+  translation -0.298245 0.23252707 5e-05
+  rotation 0 0 1 3.38702958
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_36 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 36"
+  boundingObject USE STRIP_36
+}
+Solid {
+  translation -0.32075617 0.22569838 5e-05
+  rotation 0 0 1 3.48520435
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_37 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 37"
+  boundingObject USE STRIP_37
+}
+Solid {
+  translation -0.34248962 0.2166961 5e-05
+  rotation 0 0 1 3.58337912
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_38 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 38"
+  boundingObject USE STRIP_38
+}
+Solid {
+  translation -0.36323604 0.20560691 5e-05
+  rotation 0 0 1 3.68155389
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_39 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 39"
+  boundingObject USE STRIP_39
+}
+Solid {
+  translation -0.38279562 0.19253761 5e-05
+  rotation 0 0 1 3.77972866
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_40 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 40"
+  boundingObject USE STRIP_40
+}
+Solid {
+  translation -0.40098001 0.17761407 5e-05
+  rotation 0 0 1 3.87790343
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_41 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 41"
+  boundingObject USE STRIP_41
+}
+Solid {
+  translation -0.41761407 0.16098001 5e-05
+  rotation 0 0 1 3.9760782
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_42 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 42"
+  boundingObject USE STRIP_42
+}
+Solid {
+  translation -0.43253761 0.14279562 5e-05
+  rotation 0 0 1 4.07425297
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_43 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 43"
+  boundingObject USE STRIP_43
+}
+Solid {
+  translation -0.44560691 0.12323604 5e-05
+  rotation 0 0 1 4.17242774
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_44 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 44"
+  boundingObject USE STRIP_44
+}
+Solid {
+  translation -0.4566961 0.10248962 5e-05
+  rotation 0 0 1 4.27060251
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_45 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 45"
+  boundingObject USE STRIP_45
+}
+Solid {
+  translation -0.46569838 0.08075617 5e-05
+  rotation 0 0 1 4.36877728
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_46 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 46"
+  boundingObject USE STRIP_46
+}
+Solid {
+  translation -0.47252707 0.058245 5e-05
+  rotation 0 0 1 4.46695205
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_47 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 47"
+  boundingObject USE STRIP_47
+}
+Solid {
+  translation -0.4771164 0.0351729 5e-05
+  rotation 0 0 1 4.56512682
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_48 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 48"
+  boundingObject USE STRIP_48
+}
+Solid {
+  translation -0.47942217 0.01176206 5e-05
+  rotation 0 0 1 4.6633016
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_49 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 49"
+  boundingObject USE STRIP_49
+}
+Solid {
+  translation -0.47942217 -0.01176206 5e-05
+  rotation 0 0 1 4.76147637
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_50 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 50"
+  boundingObject USE STRIP_50
+}
+Solid {
+  translation -0.4771164 -0.0351729 5e-05
+  rotation 0 0 1 4.85965114
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_51 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 51"
+  boundingObject USE STRIP_51
+}
+Solid {
+  translation -0.47252707 -0.058245 5e-05
+  rotation 0 0 1 4.95782591
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_52 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 52"
+  boundingObject USE STRIP_52
+}
+Solid {
+  translation -0.46569838 -0.08075617 5e-05
+  rotation 0 0 1 5.05600068
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_53 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 53"
+  boundingObject USE STRIP_53
+}
+Solid {
+  translation -0.4566961 -0.10248962 5e-05
+  rotation 0 0 1 5.15417545
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_54 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 54"
+  boundingObject USE STRIP_54
+}
+Solid {
+  translation -0.44560691 -0.12323604 5e-05
+  rotation 0 0 1 5.25235022
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_55 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 55"
+  boundingObject USE STRIP_55
+}
+Solid {
+  translation -0.43253761 -0.14279562 5e-05
+  rotation 0 0 1 5.35052499
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_56 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 56"
+  boundingObject USE STRIP_56
+}
+Solid {
+  translation -0.41761407 -0.16098001 5e-05
+  rotation 0 0 1 5.44869976
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_57 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 57"
+  boundingObject USE STRIP_57
+}
+Solid {
+  translation -0.40098001 -0.17761407 5e-05
+  rotation 0 0 1 5.54687453
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_58 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 58"
+  boundingObject USE STRIP_58
+}
+Solid {
+  translation -0.38279562 -0.19253761 5e-05
+  rotation 0 0 1 5.6450493
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_59 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 59"
+  boundingObject USE STRIP_59
+}
+Solid {
+  translation -0.36323604 -0.20560691 5e-05
+  rotation 0 0 1 5.74322407
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_60 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 60"
+  boundingObject USE STRIP_60
+}
+Solid {
+  translation -0.34248962 -0.2166961 5e-05
+  rotation 0 0 1 5.84139884
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_61 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 61"
+  boundingObject USE STRIP_61
+}
+Solid {
+  translation -0.32075617 -0.22569838 5e-05
+  rotation 0 0 1 5.93957361
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_62 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 62"
+  boundingObject USE STRIP_62
+}
+Solid {
+  translation -0.298245 -0.23252707 5e-05
+  rotation 0 0 1 6.03774838
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_63 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 63"
+  boundingObject USE STRIP_63
+}
+Solid {
+  translation -0.2751729 -0.2371164 5e-05
+  rotation 0 0 1 6.13592315
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_64 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 64"
+  boundingObject USE STRIP_64
+}
+Solid {
+  translation -0.25176206 -0.23942217 5e-05
+  rotation 0 0 1 6.23409792
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF STRIP_65 Box {
+        size 0.02555248 0.03 0.0001
+      }
+    }
+  ]
+  name "line 65"
+  boundingObject USE STRIP_65
+}
+DEF LFR_V2 Robot {
+  translation -0.18 -0.24 0.0005
+  children [
+    Pose { translation -0.018828 0 0.0469  children [ Shape { appearance PBRAppearance { baseColor .55 .62 .7 roughness 0.7 metalness 0 } geometry Box { size 0.152612 0.16 0.003 } } ] }
+    Pose { translation -0.05 0 0.06  children [ Shape { appearance PBRAppearance { baseColor .1 .13 .18 roughness 0.7 metalness 0 } geometry Box { size .05 .062 .023 } } ] }
+    Pose { translation 0.05 -0.02 0.012  children [ Shape { appearance PBRAppearance { baseColor .08 .4 .9 roughness 0.7 metalness 0 } geometry Box { size .02 .012 .006 } } ] }
+    Pose { translation 0.05 0 0.012  children [ Shape { appearance PBRAppearance { baseColor .08 .4 .9 roughness 0.7 metalness 0 } geometry Box { size .02 .012 .006 } } ] }
+    Pose { translation 0.05 0.02 0.012  children [ Shape { appearance PBRAppearance { baseColor .08 .4 .9 roughness 0.7 metalness 0 } geometry Box { size .02 .012 .006 } } ] }
+    DistanceSensor {
+      translation 0.0567 0.02 0.00456
+      rotation 0 1 0 1.570796327
+      name "ir left"
+      lookupTable [
+        0 1000 0
+        0.04 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.0567 0 0.00456
+      rotation 0 1 0 1.570796327
+      name "ir centre"
+      lookupTable [
+        0 1000 0
+        0.04 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.0567 -0.02 0.00456
+      rotation 0 1 0 1.570796327
+      name "ir right"
+      lookupTable [
+        0 1000 0
+        0.04 0 0
+      ]
+      type "infra-red"
+    }
+    DEF LEFT_HINGE HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor 0 0.0965 0.034
+      }
+      device [
+        RotationalMotor {
+          name "left motor"
+          acceleration 12
+          maxTorque 0.08
+        }
+      ]
+      endPoint Solid {
+        translation 0 0.0965 0.034
+        children [
+          Pose {
+            translation 0 -0.0965 -0.034
+            children [
+              Pose { translation 0 0.0965 0.034 rotation 1 0 0 1.570796327 children [ Shape { appearance PBRAppearance { baseColor .045 .055 .07 roughness 0.7 metalness 0 } geometry Cylinder { radius .034 height .027 } } ] }
+            ]
+          }
+        ]
+        name "left wheel"
+        boundingObject Pose {
+          rotation 1 0 0 1.570796327
+          children [
+            Cylinder {
+              height 0.027
+              radius 0.034
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.045
+        }
+      }
+    }
+    DEF RIGHT_HINGE HingeJoint {
+      jointParameters HingeJointParameters {
+        axis 0 1 0
+        anchor 0 -0.0965 0.034
+      }
+      device [
+        RotationalMotor {
+          name "right motor"
+          acceleration 12
+          maxTorque 0.08
+        }
+      ]
+      endPoint Solid {
+        translation 0 -0.0965 0.034
+        children [
+          Pose {
+            translation 0 0.0965 -0.034
+            children [
+              Pose { translation 0 -0.0965 0.034 rotation 1 0 0 1.570796327 children [ Shape { appearance PBRAppearance { baseColor .045 .055 .07 roughness 0.7 metalness 0 } geometry Cylinder { radius .034 height .027 } } ] }
+            ]
+          }
+        ]
+        name "right wheel"
+        boundingObject Pose {
+          rotation 1 0 0 1.570796327
+          children [
+            Cylinder {
+              height 0.027
+              radius 0.034
+            }
+          ]
+        }
+        physics Physics {
+          density -1
+          mass 0.045
+        }
+      }
+    }
+    DEF CASTER BallJoint {
+      jointParameters BallJointParameters {
+        anchor -0.057031 -0.000119 0.007006
+      }
+      endPoint Solid {
+        translation -0.057031 -0.000119 0.007006
+        children [
+          Pose {
+            translation 0.057031 0.000119 -0.007006
+            children [
+              Pose { translation -0.057031 -0.000119 0.007006  children [ Shape { appearance PBRAppearance { baseColor .8 .8 .8 roughness 0.7 metalness 0 } geometry Sphere { radius .007 } } ] }
+            ]
+          }
+        ]
+        name "caster ball"
+        boundingObject Sphere {
+          radius 0.007
+        }
+        physics Physics {
+          density -1
+          mass 0.01
+        }
+      }
+    }
+  ]
+  name "LFR_V2"
+  boundingObject Pose {
+    translation -0.018828 0 0.0469
+    children [
+      Box {
+        size 0.152612 0.16 0.003
+      }
+    ]
+  }
+  physics Physics {
+    density -1
+    mass 0.4
+    centerOfMass [
+      -0.019 0 0.04
+    ]
+  }
+  controller "compare"
+  controllerArgs [
+    "baseline"
+  ]
+  supervisor TRUE
+}

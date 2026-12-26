@@ -1,0 +1,9 @@
+run,outcome,seconds,rms_mm,peak_mm,losses
+Oval baseline,4/4,31.80,2.58,5.00,0
+Oval PID,4/4,30.46,2.58,5.68,0
+Sharp turns,4/4,42.68,4.68,15.98,125
+Sharp turns - second start,Lost at 1/4,18.19,4.51,11.68,12
+S-curve,4/4,40.39,2.49,4.95,0
+Variable width,4/4,51.77,2.70,5.00,22
+Broken line - pivot,Lost at 0/4,3.89,0.01,0.02,1
+Broken line - forward recovery,4/4,38.97,2.65,5.00,1
