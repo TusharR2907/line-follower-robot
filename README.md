@@ -10,7 +10,7 @@ A two-wheel differential-drive robot designed to follow a dark line on a light s
 
 ## Mechanical layout
 
-I designed the chassis and mounting supports, positioned the components and set up the joints in Fusion. The assembly also uses downloaded component models. Their credits are listed below as pending verification.
+I designed the chassis and mounting supports, positioned the components and set up the joints in Fusion. The assembly also uses downloaded component models. See [third-party CAD model credits](#third-party-cad-model-credits) for source notes.
 
 | Assembly | CAD configuration | Purpose |
 | --- | --- | --- |
@@ -118,14 +118,17 @@ For the gap experiment, the V3 world selects a separate recovery mode. It drives
 
 ## Third-party CAD model credits
 
-| Model | Creator and source | Licence or redistribution terms |
+I designed the chassis and supports and assembled the robot in Fusion 360. I used Google Search to find third-party component models. The search links below help locate the original listings. Exact creators, download pages and redistribution terms remain unverified unless specified.
+
+| Component | Fusion name or identifying detail | Source or lookup |
 | --- | --- | --- |
-| BO motor and wheel | [Add creators and original model links] | [Verify each model] |
-| Ball caster | [Add creator and source] | [Verify] |
-| TCRT5000 module | [Add creator and source] | [Verify] |
-| ESP32 development board | [Add creator and source] | [Verify] |
-| DRV8833 carrier | [Add creator and source] | [Verify] |
-| Four-AA holder and cells | [Add creators and original model links] | [Verify each model] |
+| BO gearmotor | bo motor tangential | [Google Search](https://www.google.com/search?q=bo%20motor%20tangential%20CAD%20model) |
+| Drive wheel | 65 mm nominal, 68 mm measured | [Google Search](https://www.google.com/search?q=65mm%2068mm%20robot%20wheel%20GrabCAD) |
+| Ball caster | Caster Ball Wheel | [Google Search](https://www.google.com/search?q=Caster%20Ball%20Wheel%20CAD%20model) |
+| IR module | TCRT5000 | [Google Search](https://www.google.com/search?q=TCRT5000%20CAD%20model) |
+| ESP32 board | esp32 type b | [Google Search](https://www.google.com/search?q=esp32%20type%20b%20GrabCAD) |
+| Motor driver | DRV8833 dual motor driver carrier | [Pololu STEP model](https://www.pololu.com/product/2130/resources) (manufacturer reference, exact file match pending) |
+| Four-AA holder | 1_5V_holder4AA | [Google Search](https://www.google.com/search?q=1_5V_holder4AA%20GrabCAD) |
+| Rechargeable cell | Batteria ricaricabile stilo | [Google Search](https://www.google.com/search?q=Batteria%20ricaricabile%20stilo%20CAD%20model) |
 
-Redistribution permissions for the downloaded models are unconfirmed. Check the terms for each part before sharing the full assembly.
-
+The public Webots worlds use simple shapes. The downloaded CAD files are excluded until their redistribution terms can be verified.
