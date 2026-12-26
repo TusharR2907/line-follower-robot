@@ -2,7 +2,9 @@
 
 A two-wheel differential-drive robot designed to follow a dark line on a light surface. Three downward-facing infrared sensors sit ahead of the drive wheels so the controller can detect a bend before the axle reaches it.
 
-**Current stage — mechanical CAD.** I assembled V2 in Autodesk Fusion 360 and checked the exported STEP geometry. Webots simulation, Python control and PID tuning are planned. Physical testing and line-following performance remain unverified.
+**Simulated in Webots with Python.** The PID controller completed the oval in 30.46 s with zero line losses. A separate recovery test crossed a 30 mm gap in 340 ms. Sharp corners remain a challenge. Physical testing is pending.
+
+[Run the simulation](#run-the-simulation) · [Review the results](#simulation-results) · [Download results as CSV](results.csv)
 
 ![Isometric view of the LFR V2 chassis, drive wheels, ESP32 and four-cell battery holder](images/01-isometric.png)
 
@@ -61,7 +63,7 @@ The dimensions below come from the CAD geometry in `LFR-v2(1).step`. The front i
 | Caster ball diameter | 14 mm |
 | Caster assembly height | 15.6 mm |
 
-The original axle target was 55 mm from the front. The final CAD position is 57.478 mm. The nominal wheel selection was 65 mm, while the model measures 68 mm across the tread. The first simulation will use the measured geometry.
+The original axle target was 55 mm from the front. The final CAD position is 57.478 mm. The nominal wheel selection was 65 mm, while the model measures 68 mm across the tread. The simulation uses a 34 mm wheel radius.
 
 ## Estimates and design assumptions
 
@@ -69,27 +71,50 @@ The original axle target was 55 mm from the front. The final CAD position is 57.
 | --- | ---: | --- |
 | Drive wheel track | ≈193 mm | Estimated between tyre midplanes |
 | Sensor lead ahead of axle | ≈56.7 mm | Estimated from the optical tip positions |
-| Sensor clearance target | 3–5 mm | Design target pending sensor calibration |
+| Sensor clearance target | 3–5 mm | Design target pending physical calibration |
 | Motor speed | 150 RPM | Proposed motor rating, unverified under load |
-| Mass, centre of gravity and wheel friction | TBD | Needed for simulation tuning |
+| Mass, centre of gravity and wheel friction | TBD | Physical values unverified |
 
 ## Connector clearance
 
-Fusion flagged overlaps between the four-pin sensor connectors and the support plate. The simulation plan uses simplified collision shapes and excludes connector detail. A physical build would require checking connector clearance and resolving those overlaps.
+Fusion flagged overlaps between the four-pin sensor connectors and the support plate. The simulation uses simplified collision shapes and excludes connector detail. A physical build would require checking connector clearance and resolving those overlaps.
 
-## Planned simulation and control
+## Run the simulation
 
-1. **Build the Webots model.** Keep the chassis and two drive wheels separate, define collision shapes, add motorised wheel joints and model the rear support.
+1. Download the repository ZIP and extract it. Keep `webots/controllers` and `webots/worlds` together.
+2. Use Webots R2027a with Python 3 configured. Choose **File → Open World**, open [pid.wbt](webots/worlds/pid.wbt) on your computer and press Play.
+3. Read the final two console lines. Reload the original world between trials without saving a moved robot. Open the other worlds below to change tests. No manual gain edits are needed.
 
-2. **Validate motion.** Check ground contact, forward travel and turning in both directions before enabling line following.
+The public worlds use simple visual shapes because the downloaded CAD components have unverified redistribution terms. The recorded tests used CAD visuals. The public versions retain the sensor positions, wheel joints, collision shapes and simulated masses (400 g body, 45 g per wheel, 10 g caster ball). These masses are assumptions. The public versions have not been rerun in Webots.
 
-3. **Calibrate the sensors.** Compare each sensor's readings over the line and background. Track width and detection thresholds are TBD.
+## Simulation results
 
-4. **Implement a Python baseline.** Use the three readings to steer and define a safe response when the line is lost.
+| World | Outcome | Time (s) | Axle RMS (mm) | Peak (mm) | Losses |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Oval baseline](webots/worlds/baseline.wbt) | 4/4 | 31.80 | 2.58 | 5.00 | 0 |
+| [Oval PID](webots/worlds/pid.wbt) | 4/4 | 30.46 | 2.58 | 5.68 | 0 |
+| [Sharp turns](webots/worlds/01_sharp_turns.wbt) | 4/4 | 42.68 | 4.68 | 15.98 | 125 |
+| Sharp turns, second start | Lost at 1/4 | 18.19 | 4.51 | 11.68 | 12 |
+| [S-curve](webots/worlds/02_s_curve.wbt) | 4/4 | 40.39 | 2.49 | 4.95 | 0 |
+| [Variable width](webots/worlds/03_variable_width.wbt) | 4/4 | 51.77 | 2.70 | 5.00 | 22 |
+| [Broken line, pivot](webots/worlds/04_broken_line.wbt) | Lost at 0/4 | 3.89 | 0.01 | 0.02 | 1 |
+| [Broken line, forward recovery](webots/worlds/04_gap_v3.wbt) | 4/4 | 38.97 | 2.65 | 5.00 | 1 |
 
-5. **Evaluate PID steering.** Compare the baseline and PID controllers on the same track at the same target speed. Record line losses, tracking error and lap time.
+These are individual runs. Failed runs show elapsed time and errors up to the stop. Track lengths differ. On the oval, PID cut lap time by 1.34 s (4.21%) at the same reported RMS error, while peak error increased by 0.68 mm.
 
-No simulation results are available yet. Webots version, controller entry point, run instructions and PID gains are TBD.
+The sharp-turn runs started with 0.00 and 2.93 mm of axle deviation. The second stopped at the second corner. The difference in starting conditions limits conclusions about repeatability. The S-curve run started 3.69 mm off centre. The bundled worlds start centred.
+
+### How steering works
+
+The three simulated IR sensors averaged about 810 on white and 443 on black during calibration. A reading below 626.3 counts as black. For example, `110` means the left and centre sensors see black.
+
+The [oval controller](webots/controllers/compare/compare.py) compares a wheel-speed table with PID. For a visible line, steering error is (left − right) / (left + centre + right). The gains are Kp = 2.6, Ki = 0.28 and Kd = 0.065. Positive correction slows the left wheel and speeds up the right. Supervisor position is used only for scoring and stopping.
+
+The [track controller](webots/controllers/track_test/track_test.py) counts each transition to `000` as a loss, including brief flickers. It normally pivots to search and stops after 1.2 s without detection. On the 15 mm bend the line can fit between sensors spaced 20 mm apart. On the 45 mm bend all three can see black at once.
+
+For the gap experiment, the V3 world selects a separate recovery mode. It drives straight for up to 500 ms before pivoting. At 2.6 rad/s and a wheel radius of 34 mm, crossing 30 mm takes about 340 ms, matching the recorded recovery. This mode has only been demonstrated on the broken line.
+
+[Track scoring](webots/controllers/track_test/scoring.py) measures the axle midpoint against the reference path, including the missing section. RMS summarises deviation across simulation steps and peak is the largest deviation.
 
 ## Third-party CAD model credits
 
@@ -103,3 +128,4 @@ No simulation results are available yet. Webots version, controller entry point,
 | Four-AA holder and cells | [Add creators and original model links] | [Verify each model] |
 
 Redistribution permissions for the downloaded models are unconfirmed. Check the terms for each part before sharing the full assembly.
+
